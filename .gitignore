@@ -1,0 +1,17 @@
+# IDE & System Files
+.vs/
+.vscode/
+*.user
+*.suo
+.idea/
+*.iml
+
+# Java
+target/
+*.class
+
+# Node / Frontend
+node_modules/
+dist/
+build/
+.env
