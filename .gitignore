@@ -14,4 +14,4 @@ target/
 node_modules/
 dist/
 build/
-.env
+.envasset-management/src/main/resources/application.properties

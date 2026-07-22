@@ -26,6 +26,26 @@ AssetMgr is a full-stack enterprise application designed to streamline IT asset 
 * Recharts (Data Visualization)
 * CSS3 (Custom Responsive Design)
 
+## 📸 Screenshots
+
+**Login**
+![Login Page](./screenshots/login.png)
+
+**Dashboard**
+![Dashboard](./screenshots/dashboard.png)
+
+**Asset Inventory**
+![Assets Table](./screenshots/assets-table.png)
+
+**Employee Directory**
+![Employee Directory](./screenshots/employee.png)
+
+**Add Asset**
+![Add Asset Modal](./screenshots/add-asset-modal.png)
+
+**Reports**
+![Reports](./screenshots/reports.png)
+
 ## ⚙️ How to Run Locally
 
 ### 1. Backend Setup
